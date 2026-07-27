@@ -7,11 +7,11 @@
 Web developer obsessed with backend engineering, cloud infrastructure, and highly optimized system architecture. I spend my time exploring Linux internals, concurrent programming systems, and low-level execution performance for fun.
 
 - **Currently Shipping:** [AlgoScope](https://github.com/algoscope-hq/algoscope) — A high-velocity algorithm learning playground and playground sandbox.
-- **Scale Metric:** Orchestrating an active ecosystem scaling through 80+ open-source contributors and hundreds of concurrent forks.
+- **Scale Metric:** Orchestrating an active ecosystem scaling through 95+ open-source contributors and hundreds of concurrent forks.
 - **Philosophy:** Iterating, improving, automated workflow testing — on repeat.
 
 <div align="center">
-<a href="https://adityapaul26.vercel.app/"><strong>website</strong></a>  | <a href="https://inkspire-gt6m.onrender.com/"><strong>blogs</strong></a>  | <a href="https://linkedin.com/in/aditya-paul-b8881a31b"><strong>linkedin</strong></a>  | <a href="mailto:adityapaul2603@gmail.com"><strong>email</strong></a>
+<a href="https://adityapaul26.vercel.app/"><strong>website</strong></a>  | <a href="https://adityapaul26.vercel.app/blog"><strong>blogs</strong></a>  | <a href="https://linkedin.com/in/aditya-paul-b8881a31b"><strong>linkedin</strong></a>  | <a href="mailto:adityapaul2603@gmail.com"><strong>email</strong></a>
 </div>
 </samp>
 
