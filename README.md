@@ -17,63 +17,31 @@ Web developer obsessed with backend engineering, cloud infrastructure, and highl
 
 ---
 
-## 🛠️ Organized Core Competencies
+### Core Languages
+<img src="https://skillicons.dev/icons?i=cpp,c,js,ts,py,java" alt="Languages" />
 
-### 💻 Core Languages
+### Backend Architecture & Databases
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,postman" alt="Backend & DB" />
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,c,js,ts,py,java,kotlin,latex" alt="Languages" />
-  </a>
-</p>
+### Frontend Engineering & UI
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,d3" alt="Frontend" />
 
-### ⚙️ Backend Architecture & Databases
+### DevOps, System Control & Automation
+<img src="https://skillicons.dev/icons?i=git,github,docker,bash,vercel" alt="Devops & Automations" />
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,postman" alt="Backend & DB" />
-  </a>
-</p>
+### Artificial Intelligence & Machine Learning
+<img src="https://skillicons.dev/icons?i=sklearn" alt="AI/ML" />
 
-### 🎨 Frontend Engineering & UI
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,d3,html,css" alt="Frontend" />
-  </a>
-</p>
-
-### 🛡️ DevOps, System Control & Automation
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,docker,bash,powershell,npm,yarn,vercel" alt="Devops & Automations" />
-  </a>
-</p>
-
-### 🧠 Artificial Intelligence & Machine Learning
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,sklearn" alt="AI/ML" />
-  </a>
-</p>
-
-### 🧰 OS Environments & Environments
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,ubuntu,arch,vim,neovim,androidstudio,vscode,idea,obsidian" alt="Tools" />
-  </a>
-</p>
+### OS & Development Environments
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,arch,neovim,androidstudio,vscode,idea" alt="Tools" />
 
 ---
 
-## 📊 Developer Ecosystem Analytics
+## Developer Ecosystem Analytics
 
 <div align="center">
   
-  <h3>📈 Metrics Overview</h3>
+  <h3>Metrics Overview</h3>
   <br>
   
   <p align="center">
@@ -81,7 +49,7 @@ Web developer obsessed with backend engineering, cloud infrastructure, and highl
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adityapaul26&theme=react" alt="Repos per Language" />
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=adityapaul26&theme=react" alt="Most Commit Language" />
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adityapaul26&theme=react" alt="Stats" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=adityapaul26&theme=react&utcOffset=8" alt="Productive Time" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=adityapaul26&theme=react&utcOffset=5.5" alt="Productive Time" />
   </p>
 
 <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=adityapaul26&theme=tokyonight-duo&border_radius=25" alt="GitHub Streak" /></a>
@@ -97,7 +65,7 @@ Web developer obsessed with backend engineering, cloud infrastructure, and highl
 
 ---
 
-## 🧠 Algorithmic Performance Profile
+## Algorithmic Performance Profile
 
 <div align="center">
   <a href="https://leetcode.com/u/Adityapaul2609/">
