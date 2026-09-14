@@ -68,8 +68,8 @@ Web developer obsessed with backend engineering, cloud infrastructure, and highl
 ## Algorithmic Performance Profile
 
 <div align="center">
-  <a href="https://leetcode.com/u/Adityapaul2609/">
-    <img src="https://leetcard.jacoblin.cool/Adityapaul2609?theme=dark&font=JetBrains%20Mono&ext=contest" alt="LeetCode stats" />
+  <a href="https://leetcode.com/u/adityapaul26/">
+    <img src="https://leetcard.jacoblin.cool/adityapaul26?theme=dark&font=JetBrains%20Mono&ext=contest" alt="LeetCode stats" />
   </a>
 </div> 
   <br><br>
