@@ -53,13 +53,6 @@ Web developer obsessed with backend engineering, cloud infrastructure, and highl
   </p>
 
 <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=adityapaul26&theme=tokyonight-duo&border_radius=25" alt="GitHub Streak" /></a>
-
-  <p align="center">
-    <img src="https://github-trophies.vercel.app/?username=adityapaul26&row=2&column=9&theme=catppuccin" width="100%" alt="Recognition Board" />
-  </p>
-
-  <a href="https://github.com/adityapaul26">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityapaul26&theme=dracula&bg_color=0d0d2b&color=A78BFA&line=7C3AED&point=A78BFA&hide_border=true" width="100%" alt="Activity Matrix" />
   </a>
 </div>
 
