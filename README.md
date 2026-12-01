@@ -37,27 +37,6 @@ Web developer obsessed with backend engineering, cloud infrastructure, and highl
 
 ---
 
-## Developer Ecosystem Analytics
-
-<div align="center">
-  
-  <h3>Metrics Overview</h3>
-  <br>
-  
-  <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adityapaul26&theme=react" alt="Profile Details" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adityapaul26&theme=react" alt="Repos per Language" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=adityapaul26&theme=react" alt="Most Commit Language" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adityapaul26&theme=react" alt="Stats" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=adityapaul26&theme=react&utcOffset=5.5" alt="Productive Time" />
-  </p>
-
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=adityapaul26&theme=tokyonight-duo&border_radius=25" alt="GitHub Streak" /></a>
-  </a>
-</div>
-
----
-
 ## Algorithmic Performance Profile
 
 <div align="center">
